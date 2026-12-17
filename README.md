@@ -12,7 +12,7 @@ on when the room gets dark.
 - Breadboard and jumper wires
 
 ## Wiring
-![Wiring diagram](docs/wiring.png)
+![Wiring diagram](wiring.png)
 
 | Connection | From | To |
 |---|---|---|
